@@ -1,0 +1,6 @@
+{
+  "name": "CETHAR P+A",
+  "description": "Smart Attendance & Overtime Management — 3D Employee Attendance, Overtime & 12-Month Reporting System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
